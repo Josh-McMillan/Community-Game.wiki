@@ -3,7 +3,7 @@
 * [Design](https://github.com/Josh-McMillan/Community-Game/wiki/Design)
     * [Gameplay](https://github.com/Josh-McMillan/Community-Game/wiki/Design/Gameplay)
         * [Items and Equipment](https://github.com/Josh-McMillan/Community-Game/wiki/Design/Gameplay/Equipment)
-    * [World] (https://github.com/Josh-McMillan/Community-Game/wiki/Design/World)
+    * [World](https://github.com/Josh-McMillan/Community-Game/wiki/Design/World)
     * [Story](https://github.com/Josh-McMillan/Community-Game/wiki/Design/Story)
     * [UI](https://github.com/Josh-McMillan/Community-Game/wiki/Design/UI)
     * [Visuals](https://github.com/Josh-McMillan/Community-Game/wiki/Design/Visuals)
