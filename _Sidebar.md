@@ -1,0 +1,7 @@
+* [Home](https://github.com/Josh-McMillan/Community-Game/wiki)
+* [Team](https://github.com/Josh-McMillan/Community-Game/wiki/Team)
+* [Design](https://github.com/Josh-McMillan/Community-Game/wiki/Design)
+    * [Gameplay](https://github.com/Josh-McMillan/Community-Game/wiki/Design/Gameplay)
+    * [Story](https://github.com/Josh-McMillan/Community-Game/wiki/Design/Story)
+    * [UI](https://github.com/Josh-McMillan/Community-Game/wiki/Design/UI)
+    * [Visuals](https://github.com/Josh-McMillan/Community-Game/wiki/Design/Visuals)
