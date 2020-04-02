@@ -1,5 +1,5 @@
 ### Overview
-The player will navigate an “overworld” or “hub world” through which he can access one of several other procedurally-generated zones. Each of those zones will contain unique bosses which have to be completed before confronting the final boss. 
+The player will navigate a metroidvania style “overworld” or “hub world” through which he can access one of several other procedurally-generated dungeons. Each of those dungeons will contain unique bosses which have to be completed before confronting the final boss. 
 ### Objectives & Rewards
 Each zone will contain procedurally generated weapon drops. In addition, by defeating the boss in each zone, he will unlock equipment which he can use elsewhere in the world to unlock otherwise unreachable areas.
 
