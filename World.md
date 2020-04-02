@@ -10,10 +10,15 @@ Overall, some dungeons can be more natural in their generation like cave environ
 
 -Jungle (maybe with vines to climb/swing on)
 -Ice
+
 -Dark Dungeon (more magic/spirit type enemies and darker aesthetic)
+
 -Simple Dungeon (basic enemies such as skeletons and rats)
+
 -Magic Library
+
 -Sewer
+
 -Water
 
 
