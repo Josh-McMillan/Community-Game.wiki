@@ -9,6 +9,7 @@ After the first boss fight there will be a safe zone where the player can decide
 Overall, some dungeons can be more natural in their generation like cave environments. Others can be more structured such as in typical dungeon crawler games.
 
 -Jungle (maybe with vines to climb/swing on)
+
 -Ice
 
 -Dark Dungeon (more magic/spirit type enemies and darker aesthetic)
