@@ -6,7 +6,8 @@
 ### SpatialPlays
     Music and Sound
 ### Marlo 
-    Undecided
+    Item Pickups
+    NPC interactions (if we add NPCs)
 ### Alex 
     Combat
     Code review
