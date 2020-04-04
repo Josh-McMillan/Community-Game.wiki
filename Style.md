@@ -18,6 +18,7 @@ The official C# style guide generally recommends the following:
 * Indent continuation lines
 * Have at least one blank line between method definitions and property definitions
 * Use paranthesis to make clauses apparent, ie. ((val1 > val2) && (val1 > val3)) rather than (val1 > val2 && val1 > val3)
+
 Additionally, {INSERT BRACE STYLE ONCE DECIDED UPON} is preferred in this project, but not enforced.
 ### Typing
 Avoid implicit typing wherever it is not explicitly preferable - always specify the datatype of your variables, so that any developers working with your code can always tell what type something needs to be at a glance.
