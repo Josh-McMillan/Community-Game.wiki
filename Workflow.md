@@ -23,7 +23,7 @@ If you prefer Github Desktop, GitKraken or any other GUI tools, please submit an
     preferably named by feature, such as "combat-system"
 3. Add any changed/created files with "git add ."
 3. Make your changes, and then 'git commit -m "message"', with the message being a short description of what you have modified. "git push" to submit changes upstream.
-4. Go to the Github repo in your browser and open a pull request for your branch
+4. Go to the Github repo in your browser and open a pull request for your branch. Request review from a collaborator and assign someone with relevant experience if you feel it is necessary and appropriate.
 5. Await code review and approval to merge.
 
 ### Editing the Wiki
