@@ -11,11 +11,12 @@ If you prefer Github Desktop, GitKraken or any other GUI tools, please submit an
     Git likely comes with your distro, so just open a terminal in the directory you want the project in.
 
 ###  Setting up the project:
-1. Type in `git clone https://github.com/Josh-McMillan/Community-Game.git"
+1. Type in "git clone https://github.com/Josh-McMillan/Community-Game.git"
 2. Type in "cd Community-Game" to enter the directory 
 3. Type "git checkout dev" to check out the dev branch, then "git pull"
 
 ### Proposing & Making Changes
+0. "git pull" to make sure you have an up-to-date copy of the dev branch
 1. Open an issue for the change you want to make/feature you want to add
 2. Create a branch by going into Git Bash and typing in: 
         "git checkout -b branch-name"
