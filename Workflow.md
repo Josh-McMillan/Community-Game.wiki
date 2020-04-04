@@ -1,0 +1,28 @@
+## Workflow Information
+### Setting up Git
+These instructions are for the command-line git tools.
+If you prefer Github Desktop, GitKraken or any other GUI tools, please submit an issue for them to be added.
+* Windows:
+    1. Install Git Bash from the following page: [Git Bash Download](https://git-scm.com/downloads)
+    2. Go into your documents, or whichever directory you would prefer the project files be saved in
+    3. Right-click within Windows Explorer and click "Git Bash here"
+* Linux:
+    Git likely comes with your distro, so just open a terminal in the directory you want the project in.
+
+###  Setting up the project:
+1. Type in `git clone https://github.com/Josh-McMillan/Community-Game.git"
+2. Type in "cd Community-Game" to enter the directory 
+3. Type "git checkout dev" to check out the dev branch, then "git pull"
+
+### Proposing Changes
+1. Open an issue for the change you want to make/feature you want to add
+2. Create a branch by going into Git Bash and typing in: 
+        "git checkout -b branch-name"
+    preferably named by feature, such as "combat-system"
+3. Make your changes, and then 'git commit -m "message"', with the message being a short description of what you have modified. "git push" to submit changes upstream.
+4. Go to the Github repo in your browser and open a pull request for your branch
+5. Await code review and approval to merge.
+
+### Editing the Wiki
+Please do not edit the Wiki directly! Open an issue first and then make changes; if you would like to request documentation be written into the Wiki for a class you have written, please mention @AlexanderKyron in the pull request for the feature (or open an issue).
+# DO NOT MAKE CHANGES & COMMIT DIRECTLY TO MASTER
