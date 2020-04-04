@@ -28,4 +28,5 @@ If you prefer Github Desktop, GitKraken or any other GUI tools, please submit an
 
 ### Editing the Wiki
 Please do not edit the Wiki directly! Open an issue first and then make changes; if you would like to request documentation be written into the Wiki for a class you have written, please mention @AlexanderKyron in the pull request for the feature (or open an issue).
+This is because, while Github does support cloning the Wiki as a repo (and editing directly from the page), it doesn't support all the features that a normal repository has - namely pull requests, issues and easy branching - so it is preferable to centralize all of this work and simply request changes through issues in the normal repo, at the very minimum as a way to notify the Wiki maintainer that changes are being made.
 # DO NOT MAKE CHANGES & COMMIT DIRECTLY TO MASTER
