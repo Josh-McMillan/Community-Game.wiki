@@ -7,7 +7,7 @@ This is simply a quick glance reference for the most basic elements; when in dou
 ### Field Names
 Field names are not to be prefixed with Hungarian notation. After a team vote we have decided to forego Hungarian notation in favor of the official conventions for C# and .NET programming.
 
-camelCase variable names and PascalCase variables for consistency.
+camelCase variable names and PascalCase methods for consistency.
 
 Do not shorten words, abbreviate or use acronyms in variable names where not explicitly appropriate (use your best judgement). Good code is readable, and your variable names are no exception.
 ### Indentation & Braces
