@@ -1,5 +1,6 @@
 * [Home](https://github.com/Josh-McMillan/Community-Game/wiki)
 * [Team](https://github.com/Josh-McMillan/Community-Game/wiki/Team)
+* [Technologies](https://github.com/Josh-McMillan/Community-Game/wiki/Technologies)
 * [Design](https://github.com/Josh-McMillan/Community-Game/wiki/Design)
     * [Gameplay](https://github.com/Josh-McMillan/Community-Game/wiki/Gameplay)
         * [Items and Equipment](https://github.com/Josh-McMillan/Community-Game/wiki/Equipment)
