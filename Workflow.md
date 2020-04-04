@@ -15,11 +15,12 @@ If you prefer Github Desktop, GitKraken or any other GUI tools, please submit an
 2. Type in "cd Community-Game" to enter the directory 
 3. Type "git checkout dev" to check out the dev branch, then "git pull"
 
-### Proposing Changes
+### Proposing & Making Changes
 1. Open an issue for the change you want to make/feature you want to add
 2. Create a branch by going into Git Bash and typing in: 
         "git checkout -b branch-name"
     preferably named by feature, such as "combat-system"
+3. Add any changed/created files with "git add ."
 3. Make your changes, and then 'git commit -m "message"', with the message being a short description of what you have modified. "git push" to submit changes upstream.
 4. Go to the Github repo in your browser and open a pull request for your branch
 5. Await code review and approval to merge.
