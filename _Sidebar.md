@@ -1,4 +1,5 @@
 * [Home](https://github.com/Josh-McMillan/Community-Game/wiki)
+* [Workflow Guide](https://github.com/Josh-McMillan-Community-Game/wiki/Workflow)
 * [Team](https://github.com/Josh-McMillan/Community-Game/wiki/Team)
 * [Technologies](https://github.com/Josh-McMillan/Community-Game/wiki/Technologies)
 * [Design](https://github.com/Josh-McMillan/Community-Game/wiki/Design)

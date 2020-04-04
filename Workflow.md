@@ -1,4 +1,5 @@
 ## Workflow Information
+If you are new to Git with teams, please read this document before proceeding with implementing new features.
 ### Setting up Git
 These instructions are for the command-line git tools.
 If you prefer Github Desktop, GitKraken or any other GUI tools, please submit an issue for them to be added.
