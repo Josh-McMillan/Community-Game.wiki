@@ -16,6 +16,10 @@ If you prefer Github Desktop, GitKraken or any other GUI tools, please submit an
 3. Type "git checkout dev" to check out the dev branch, then "git pull"
 
 ### Proposing & Making Changes
+Before you can make changes; you have to become a contributor on the project.
+Message SpatialPlays on Discord with either your email or your GitHub username and he will add you to the role when he gets the opportunity to. Once this has been done, you can continue working through the Workflow guide.
+
+
 0. "git pull" to make sure you have an up-to-date copy of the dev branch
 1. Open an issue for the change you want to make/feature you want to add
 2. Create a branch by going into Git Bash and typing in: 
