@@ -8,6 +8,8 @@
 ### Marlo 
     Item Pickups
     NPC interactions (if we add NPCs)
+    Character SFX
+    Minor tasks
 ### Alex 
     Combat
     Code review
