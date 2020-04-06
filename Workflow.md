@@ -16,19 +16,19 @@ If you prefer Github Desktop, GitKraken or any other GUI tools, please submit an
 3. Type "git checkout dev" to check out the dev branch, then "git pull"
 
 ### Proposing & Making Changes
-Before you can make changes; you have to become a contributor on the project.
+**Notice: **Before you can make changes; you have to become a contributor on the project.
 Message SpatialPlays on Discord with either your email or your GitHub username and he will add you to the role when he gets the opportunity to. Once this has been done, you can continue working through the Workflow guide.
 
 
-0. "git pull" to make sure you have an up-to-date copy of the dev branch
-1. Open an issue for the change you want to make/feature you want to add
-2. Create a branch by going into Git Bash and typing in: 
+1. "git pull" to make sure you have an up-to-date copy of the dev branch
+2. Open an issue for the change you want to make/feature you want to add
+3. Create a branch by going into Git Bash and typing in: 
         "git checkout -b branch-name"
     preferably named by feature, such as "combat-system"
-3. Add any changed/created files with "git add ."
-3. Make your changes, and then 'git commit -m "message"', with the message being a short description of what you have modified. "git push" to submit changes upstream.
-4. Go to the Github repo in your browser and open a pull request for your branch. Request review from a collaborator and assign someone with relevant experience if you feel it is necessary and appropriate.
-5. Await code review and approval to merge.
+4. Add any changed/created files with "git add ."
+5. Make your changes, and then 'git commit -m "message"', with the message being a short description of what you have modified. "git push" to submit changes upstream.
+6. Go to the Github repo in your browser and open a pull request for your branch. Request review from a collaborator and assign someone with relevant experience if you feel it is necessary and appropriate.
+7. Await code review and approval to merge.
 
 ### Editing the Wiki
 Please do not edit the Wiki directly! Open an issue first and then make changes; if you would like to request documentation be written into the Wiki for a class you have written, please mention @AlexanderKyron in the pull request for the feature (or open an issue).
