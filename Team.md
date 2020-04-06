@@ -15,10 +15,6 @@
     Code review
     Repo maintenance
     Documentation
-### VexedProgrammer 
-    Core system code
-    Project management
-    Code reviews
 ### Zach (The American)
     Wants to contribute in limited capacity.
 ### Isaac (Seeker) 
